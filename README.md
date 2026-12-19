@@ -18,7 +18,7 @@ The header menu and footer are repeated in each page; when adding a page or chan
 Other files:
 
 - `logo.png`, `og.jpg` — party emblem and social-share image
-- `pulsenode-logo.webp` — PulseNode Media & Tech logo for the developer credit in the footer
+- `pulsenode-logo-light.webp`, `pulsenode-logo.webp` — PulseNode Media & Tech logo for the footer credit (dark lettering for light mode, white lettering for dark mode)
 - `favicon.ico`, `favicon-32.png`, `icon-192.png`, `apple-touch-icon.png` — browser tab / home-screen icons
 - `CNAME` — tells GitHub Pages to serve the site on ganasurakshaparty.org
 
