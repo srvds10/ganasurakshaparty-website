@@ -200,4 +200,6 @@ footer p { margin: 4px 0; }
 }
 .credit > span { font-size: 10px; text-transform: uppercase; letter-spacing: 1.2px; font-weight: 600; color: var(--muted); }
 .credit-logo img { display: block; width: 110px; height: auto; transition: transform .2s ease, filter .2s ease; }
-.credit-logo img:hover { transform: translateY(-2px) scale(1.03); filter: drop-shadow(0 4px 10px rgba(34, 211, 238, .35)); }
+.credit-link { display: block; border-radius: 6px; }
+.credit-link:focus-visible { outline: 2px solid var(--brand); outline-offset: 4px; }
+.credit-link:hover img { transform: translateY(-2px) scale(1.03); filter: drop-shadow(0 4px 10px rgba(34, 211, 238, .35)); }
