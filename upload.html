@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Upload Documents &ndash; Gana Suraksha Party</title>
+  <meta name="description" content="Send PDF or JPEG documents to the Gana Suraksha Party.">
+  <meta property="og:title" content="Upload Documents &ndash; Gana Suraksha Party">
+  <meta property="og:description" content="Send PDF or JPEG documents to the Gana Suraksha Party.">
+  <meta property="og:url" content="https://ganasurakshaparty.org/upload.html">
+  <meta property="og:image" content="https://ganasurakshaparty.org/og.jpg">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;600;700;800&family=Noto+Sans+Devanagari:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="stripe"></div>
+<header>
+  <nav class="wrap nav" aria-label="Main">
+    <a class="logo" href="./"><img src="logo.png" alt="">Gana Suraksha Party</a>
+    <button type="button" class="menu-btn" aria-expanded="false" aria-controls="site-menu">Menu</button>
+    <ul id="site-menu">
+      <li><a href="./">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="leadership.html">Leadership</a></li>
+      <li><a href="videos.html">Videos</a></li>
+      <li><a href="join.html">Join</a></li>
+      <li><a href="upload.html" aria-current="page">Upload</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+  <div class="page-head">
+    <div class="wrap">
+      <h1>Upload Documents</h1>
+      <p>Send us PDF or JPEG files directly</p>
+    </div>
+  </div>
+
+  <section>
+    <div class="wrap">
+      <!-- Paste the Google Apps Script web app URL into data-endpoint (see README: "Upload page"). -->
+      <form class="upload" id="upload-form" data-endpoint="" novalidate>
+        <div class="field-row">
+          <label><span>Your name <span class="req" aria-hidden="true">*</span></span>
+            <input type="text" name="name" maxlength="100" autocomplete="name" required>
+          </label>
+          <label><span>Phone or email <span class="req" aria-hidden="true">*</span></span>
+            <input type="text" name="contact" maxlength="120" autocomplete="email" required>
+          </label>
+        </div>
+        <label><span>Message <span class="opt">(optional)</span></span>
+          <textarea name="message" rows="3" maxlength="2000"></textarea>
+        </label>
+        <label class="hp" aria-hidden="true">Website <input type="text" name="website" tabindex="-1" autocomplete="off"></label>
+
+        <div class="dropzone" id="dropzone" tabindex="0" role="button" aria-describedby="drop-help">
+          <input type="file" id="file-input" accept=".pdf,.jpg,.jpeg,application/pdf,image/jpeg" multiple hidden>
+          <svg width="40" height="40" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M19 15v4H5v-4H3v4a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-4zM11 5.83V16h2V5.83l3.59 3.58L18 8l-6-6-6 6 1.41 1.41z"/></svg>
+          <strong>Drop PDF or JPEG files here</strong>
+          <span>or <u>tap to choose files</u></span>
+          <small id="drop-help">Up to 5 files &middot; 10 MB each &middot; 20 MB total</small>
+        </div>
+        <ul class="file-list" id="file-list"></ul>
+
+        <button type="submit" class="btn btn-primary" id="upload-btn">Send files</button>
+        <p class="upload-status" id="upload-status" role="status" aria-live="polite"></p>
+      </form>
+      <p class="upload-note">Files are sent privately to the party office. Please don&rsquo;t upload anything you don&rsquo;t have the right to share.</p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <nav class="social" aria-label="Social media">
+      <a href="https://www.facebook.com/GanaSurakshaParty/" target="_blank" rel="noopener">Facebook</a>
+      <a href="https://x.com/GanaSuraksha" target="_blank" rel="noopener">X</a>
+      <a href="https://www.youtube.com/@ganasurakshaparty3954" target="_blank" rel="noopener">YouTube</a>
+    </nav>
+    <p>&copy; <span id="y">2026</span> Gana Suraksha Party. All rights reserved.</p>
+    <p>Reg. No. 56/309/2019-20/PPS-1</p>
+    <div class="credit">
+      <span>Website designed &amp; developed by</span>
+      <a class="credit-link" href="https://pulsenodemediatech.in/" target="_blank" rel="noopener" title="Visit PulseNode Media &amp; Tech">
+        <picture class="credit-logo">
+          <source srcset="pulsenode-logo.webp" media="(prefers-color-scheme: dark)">
+          <img src="pulsenode-logo-light.webp" alt="PulseNode Media &amp; Tech" width="110" height="37" loading="lazy">
+        </picture>
+      </a>
+    </div>
+  </div>
+</footer>
+<div class="stripe"></div>
+
+<script src="site.js"></script>
+</body>
+</html>
